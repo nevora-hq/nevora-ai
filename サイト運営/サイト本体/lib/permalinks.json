@@ -64,6 +64,16 @@
   "AIがもっともらしい嘘をつく理由": "basics/accuracy/hallucination-01",
   "AIと検索の使い分け": "basics/accuracy/search-vs-ai-01",
   "生成AIの学習データと著作権の基本": "basics/rights/training-data-copyright-01",
-  "生成AIを使わない理由の内訳": "basics/usage-stats/non-use-reasons-01"
+  "生成AIを使わない理由の内訳": "basics/usage-stats/non-use-reasons-01",
+  "AIの学習オフは効いているか": "basics/safety/training-opt-out-01",
+  "AI英会話の練習の頼み方": "life-learning/learning/english-conversation-01",
+  "ChatGPTの履歴が消えたとき": "chat/conversation/missing-chat-history-01",
+  "AI動画か本物か分からないとき": "life-learning/daily/ai-video-check-01",
+  "AIにやることの優先順位を頼む": "automation/tasks/task-priority-01",
+  "AIがPDFを読み込めないとき": "chat/conversation/pdf-reading-01",
+  "AIにできませんと断られるとき": "chat/conversation/request-refused-01",
+  "レポートがAI判定されたとき": "life-learning/learning/ai-detection-report-01",
+  "AIに顔写真を送ってしまったとき": "life-learning/daily/face-photo-sent-01",
+  "AI副業で売れない受からないとき": "side-income/start/no-sales-01"
  }
 }
