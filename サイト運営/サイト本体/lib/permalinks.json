@@ -74,6 +74,26 @@
   "AIにできませんと断られるとき": "chat/conversation/request-refused-01",
   "レポートがAI判定されたとき": "life-learning/learning/ai-detection-report-01",
   "AIに顔写真を送ってしまったとき": "life-learning/daily/face-photo-sent-01",
-  "AI副業で売れない受からないとき": "side-income/start/no-sales-01"
+  "AI副業で売れない受からないとき": "side-income/start/no-sales-01",
+  "AIに病気やお金の相談をするとき": "life-learning/daily/health-money-consultation-01",
+  "AIで作ったBGMを動画に使うとき": "video-audio/audio/bgm-use-01",
+  "AI翻訳が合っているかの確かめ方": "chat/translation/translation-check-01",
+  "日報と週報の下書きをAIに頼む": "automation/workplace/daily-report-01",
+  "画像生成AIのプロンプトは日本語か英語か": "image/prompting/prompt-language-01",
+  "AIの有料プランを解約できたかの確かめ方": "tools/plans/cancel-billing-01",
+  "AIでプログラミングが身につかないとき": "coding/beginners/learn-with-ai-01",
+  "個人契約のAIを仕事で使うときの線引き": "business/workplace/shadow-use-01",
+  "AIのレシピの分量が違うとき": "life-learning/cooking/ai-recipe-amount-01",
+  "AIの答えが長いときの頼み方": "chat/prompting/answer-length-01",
+  "AIに集計させた数字の確かめ方": "automation/spreadsheet/ai-totals-check-01",
+  "AI動画の動きが思った通りにならないとき": "video-audio/video/clip-motion-01",
+  "コードをAIに貼る前の秘密情報チェック": "coding/beginners/paste-secrets-01",
+  "AIに最初に何を聞くか": "basics/start/first-question-01",
+  "AIで作った謝罪メールを送る前に": "writing/business-mail/apology-mail-01",
+  "AIはアプリとブラウザ版どちらで使うか": "tools/devices/app-vs-browser-01",
+  "AIで書いた自己PRを出す前に": "life-learning/study/jikopr-ai-01",
+  "AIの会話履歴を消したのに不安なとき": "chat/safety/history-delete-01",
+  "AIで動画の台本を作る頼み方": "video-audio/script/video-script-01",
+  "AIへの質問に敬語は必要か": "basics/concepts/polite-wording-01"
  }
 }
