@@ -73,6 +73,7 @@ export default function SearchPage({ posts }) {
       title="記事検索 | AI活用の総合ガイド｜NEVORA"
       description="AI活用の総合ガイド｜NEVORAの記事をキーワードで検索できます。"
       canonicalPath="/search"
+      noindex
       panel
     >
       <h1 className="page-title">記事を検索</h1>

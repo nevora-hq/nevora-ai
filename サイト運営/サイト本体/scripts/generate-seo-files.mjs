@@ -134,7 +134,7 @@ function buildSitemap() {
     "/terms",
     ...(hasCompareItems ? ["/compare"] : []),
     "/ranking",
-    "/search",
+    // /searchは記事一覧を絞り込むだけのページなので載せない(search.js側でnoindex)。
     "/category",
   ];
 
